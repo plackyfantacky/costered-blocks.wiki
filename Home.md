@@ -55,7 +55,7 @@ Start here and dive deeper:
 
 ## Screenshots
 
-<img width="1541" height="942" alt="screenshot-flexbox-tab" src="https://github.com/user-attachments/assets/a7f7927a-e8f2-4185-9072-b5a00e2772ed" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
+<img width="100%" alt="screenshot-flexbox-tab" src="https://github.com/user-attachments/assets/a7f7927a-e8f2-4185-9072-b5a00e2772ed" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
 
 ---
 
