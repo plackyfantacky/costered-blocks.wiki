@@ -23,7 +23,7 @@ It’s designed to work seamlessly in both traditional **WordPress themes** and 
 - **Editors** who want reliable layout controls inside Gutenberg.
 - **Developers** building **headless** frontends who need structured, queryable style data.  
 - **Theme authors** who want a cooperative, non-intrusive control layer that respects `theme.json`.
-- **Anyone** who just need to "make the logo bigger" without having to setup a toolchain.
+- **Anyone** who just need to "make the logo bigger" without having to setup a toolchain or perform any arcane magic.
 
 ---
 
@@ -55,7 +55,9 @@ Start here and dive deeper:
 
 ## Screenshots
 
-<img width="100%" alt="screenshot-flexbox-tab" src="https://github.com/user-attachments/assets/a7f7927a-e8f2-4185-9072-b5a00e2772ed" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
+<img width="100%" src="https://github.com/user-attachments/assets/a7f7927a-e8f2-4185-9072-b5a00e2772ed" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
+
+<img width="100%" src="https://github.com/user-attachments/assets/810f427a-afe4-44bd-ac6c-9a8ebd63fe2a" alt="A screenshot of the Dimensions Panel in the block editor showing how modified attributes reflect in the editor preview." />
 
 ---
 
