@@ -55,9 +55,11 @@ Start here and dive deeper:
 
 ## Screenshots
 
-<img width="100%" src="https://github.com/user-attachments/assets/a7f7927a-e8f2-4185-9072-b5a00e2772ed" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
+<img width="100%" src="https://github.com/user-attachments/assets/69d58d90-bf95-4e9a-8da4-058a32b0bfe6" alt="A screenshot of the Flexbox Panel in the block editor with the current blocks settings highlighted." />
 
-<img width="100%" src="https://github.com/user-attachments/assets/810f427a-afe4-44bd-ac6c-9a8ebd63fe2a" alt="A screenshot of the Dimensions Panel in the block editor showing how modified attributes reflect in the editor preview." />
+
+<img width="100%" src="https://github.com/user-attachments/assets/3dc8f254-cb9b-4b8c-9691-0cf52de630fe" alt="A screenshot of the Dimensions Panel in the block editor showing how modified attributes reflect in the editor preview." />
+
 
 ---
 
