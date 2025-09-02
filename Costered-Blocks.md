@@ -1,5 +1,3 @@
-# Costered Blocks
-
 **Costered Blocks** is a WordPress plugin that enhances the Gutenberg editor with advanced layout and styling controls. It's also a silent protest against pretending `theme.json` is a substitute for CSS and the notion that developers can’t be trusted with stylesheets.
 It’s designed to work seamlessly in both traditional **WordPress themes** and **headless WordPress** setups (via GraphQL or REST).
 
