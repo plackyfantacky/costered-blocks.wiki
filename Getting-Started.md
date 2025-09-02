@@ -1,5 +1,3 @@
-# Getting Started
-
 This page helps you install **Costered Blocks**, enable it, and see where to find the controls.
 
 ---
