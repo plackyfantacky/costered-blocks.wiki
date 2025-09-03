@@ -3,7 +3,7 @@ This page helps you install **Costered Blocks**, enable it, and see where to fin
 ---
 
 ## Requirements
-- A recent **WordPress 6.7 site with the **Block Editor** enabled.
+- A recent **WordPress 6.7 site with the Block Editor** enabled.
 - PHP 8.3 or greater
 
 Costered Blocks saves styles as block **attributes**. If you remove the plugin later, your blocks keep their styling data.

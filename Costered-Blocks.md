@@ -26,13 +26,15 @@ It’s designed to work seamlessly in both traditional **WordPress themes** and 
 ---
 
 ## Documentation
-Start here and dive deeper:
 
-[Getting Started](./Getting-Started) – Install, requirements, quick setup
+- [Getting Started](./Getting-Started) – Install, requirements, quick setup
+- [Developing and Contributing](./Developing-and-Contributing) – Dev setup, coding conventions, PR guidelines
+- [Roadmap](./Roadmap) – What’s next (v2/responsive mode, etc.)
 
+<!-- -
 (more documentation soon...)
 
-<!-- - [Getting Started](./Getting-Started) – Install, requirements, quick setup  
+ [Getting Started](./Getting-Started) – Install, requirements, quick setup  
 - [Features](./Features) – High-level overview of what’s included  
 - [Controls Reference](./Controls-Reference) – One page per tab:
   - [Display Controls](./Display-Controls)  
@@ -45,9 +47,10 @@ Start here and dive deeper:
 - [Architecture & Development](./Architecture-&-Development) – Internals, hooks, and patterns
 - [Extending Costered Blocks](./Extending-Costered-Blocks) – Add your own controls
 - [Known Issues & Limitations](./Known-Issues-&-Limitations) – Caveats and workarounds
-- [Roadmap](./Roadmap) – What’s next (v2/responsive mode, etc.)
+
 - [Contributing](./Contributing) – Dev setup, coding conventions, PR guidelines
 - [FAQ](./FAQ) – Quick answers -->
+
 
 ---
 
@@ -63,5 +66,3 @@ Start here and dive deeper:
 - **Repository:** https://github.com/plackyfantacky/costered-blocks  
 - **Releases:** https://github.com/plackyfantacky/costered-blocks/releases  
 - **Changelog:** https://github.com/plackyfantacky/costered-blocks/blob/main/CHANGELOG.md
-
-
