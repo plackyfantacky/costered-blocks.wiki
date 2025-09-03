@@ -1,27 +1,27 @@
-**Costered Blocks** is a WordPress plugin that enhances the Gutenberg editor with advanced layout and styling controls. It's also a silent protest against pretending `theme.json` is a substitute for CSS and the notion that developers can’t be trusted with stylesheets.
-It’s designed to work seamlessly in both traditional **WordPress themes** and **headless WordPress** setups (via GraphQL or REST).
+**Costered Blocks** is a WordPress plugin that enhances the Gutenberg editor with advanced layout and styling controls. It's also a silent protest against pretending `theme.json` is a substitute for CSS - and the notion that developers can’t be trusted with stylesheets.
+It’s designed to work seamlessly in both **traditional WordPress themes** and **headless WordPress** setups (via GraphQL or REST).
 
 **Why it’s different**
 - Styles are saved as **block attributes** → they _(should)_ persist even if the plugin is deactivated.
-- Output is **theme-agnostic** and headless-friendly (easy to query, transform, and render elsewhere).
+- Output is **theme-agnostic** and headless-friendly - easy to query, transform, and render elsewhere.
 - A lightweight UI that **complements** `theme.json` rather than fighting it.
 
 ## Features at a glance
-- **Display Controls** - Allowing you to specify `display:block`, `flex`, `grid`, `none` etc.
-- **Flexbox Panel** - For controlling direction, wrap, gap, alignment, and order.
-- **Grid Templates** - Columns/rows, gaps, and _(coming soon)_ template areas.
-- **Spacing Controls** - Margin and padding with directional controls for fine control.
-- **Dimensions Panel** - ACTUAL Width/height control, (and also min/max variants).
-- **Input modes** - Toggle between `Unit` inputs (for `px`, `rem`, etc.) and plain-text inputs for custom values (e.g `calc(100vw-var(--something))`.
-- **Simple and Direct** - All UI controls map directly map to CSS styles, and not some arbitrary name like "content-width".
+- **Display Controls** – Specify `display: block`, `flex`, `grid`, `none`, etc.
+- **Flexbox Panel** – Control direction, wrap, gap, alignment, and order.
+- **Grid Templates** – Define columns, rows, gaps, and _(coming soon)_ template areas.
+- **Spacing Controls** – Margin and padding with directional controls for fine-tuning layout.
+- **Dimensions Panel** - ACTUAL width and height controls. No, really. You’re allowed to touch the box now.
+- **Input modes** - Toggle between unit inputs (`px`, `rem`, etc.) and plain-text values like `calc(100vw - var(--something))`.
+- **Simple and Direct** - All UI controls map 1:1 to CSS — not some arbitrary nonsense like “content-width.”
 
 ---
 
 ## Who is this for?
-- **Editors** who want reliable layout controls inside Gutenberg.
+- **Editors** who want layout controls in Gutenberg that *actually work*.
 - **Developers** building **headless** frontends who need structured, queryable style data.  
 - **Theme authors** who want a cooperative, non-intrusive control layer that respects `theme.json`.
-- **Anyone** who just need to "make the logo bigger" without having to setup a toolchain or perform any arcane magic.
+- **Anyone** who just need to "make the logo bigger" — without setting up a toolchain or offering a sacrifice to the Gutenberg gods.
 
 ---
 
@@ -29,12 +29,9 @@ It’s designed to work seamlessly in both traditional **WordPress themes** and 
 
 - [Getting Started](./Getting-Started) – Install, requirements, quick setup
 - [Developing and Contributing](./Developing-and-Contributing) – Dev setup, coding conventions, PR guidelines
-- [Roadmap](./Roadmap) – What’s next (v2/responsive mode, etc.)
+- [Roadmap](./Roadmap) – What’s next (v2/responsive mode, grid areas, etc.)
 
-<!-- -
-(more documentation soon...)
-
- [Getting Started](./Getting-Started) – Install, requirements, quick setup  
+<!-- (ignore these for now. more documentation soon...)
 - [Features](./Features) – High-level overview of what’s included  
 - [Controls Reference](./Controls-Reference) – One page per tab:
   - [Display Controls](./Display-Controls)  
@@ -47,10 +44,8 @@ It’s designed to work seamlessly in both traditional **WordPress themes** and 
 - [Architecture & Development](./Architecture-&-Development) – Internals, hooks, and patterns
 - [Extending Costered Blocks](./Extending-Costered-Blocks) – Add your own controls
 - [Known Issues & Limitations](./Known-Issues-&-Limitations) – Caveats and workarounds
-
-- [Contributing](./Contributing) – Dev setup, coding conventions, PR guidelines
-- [FAQ](./FAQ) – Quick answers -->
-
+- [FAQ](./FAQ) – Quick answers
+-->
 
 ---
 
