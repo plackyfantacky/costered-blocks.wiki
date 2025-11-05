@@ -4,7 +4,7 @@ This page helps you install **Costered Blocks**, enable it, and see where to fin
 
 ## Requirements
 - A recent **WordPress 6.7 site with the Block Editor** enabled.
-- PHP 8.3 or greater
+- PHP 8.0 or greater
 
 Costered Blocks saves styles as block **attributes**. If you remove the plugin later, your blocks keep their styling data.
 
@@ -14,7 +14,7 @@ Costered Blocks saves styles as block **attributes**. If you remove the plugin l
 
 ### Option A — Install from a Release (recommended)
 1. Download the latest `costered-blocks.zip` from **Releases**.
-2. In WordPress: **Plugins → Add New → Upload Plugin** → choose the ZIP → **Install Now**.
+2. In WordPress: **Plugins -> Add New -> Upload Plugin** -> choose the ZIP -> **Install Now**.
 3. Click **Activate**.
 
 ### Option B — Install via WP-CLI

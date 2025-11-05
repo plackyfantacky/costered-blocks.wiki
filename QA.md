@@ -11,8 +11,8 @@ Run this before each release.
 - No console errors or warnings on load or when switching tabs
 
 ## Display Tab
-- Toggle `block → flex → block` without errors
-- Switching `block → grid → block` does not lose unrelated attributes
+- Toggle `block -> flex -> block` without errors
+- Switching `block -> grid -> block` does not lose unrelated attributes
 
 ## Flexbox Tab (when display:flex)
 - Set direction (row/column) and wrap; gaps reflected in editor

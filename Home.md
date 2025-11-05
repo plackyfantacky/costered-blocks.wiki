@@ -2,7 +2,7 @@
 It’s designed to work seamlessly in both **traditional WordPress themes** and **headless WordPress** setups (via GraphQL or REST).
 
 **Why it’s different**
-- Styles are saved as **block attributes** → they _(should)_ persist even if the plugin is deactivated.
+- Styles are saved as **block attributes** -> they _(should)_ persist even if the plugin is deactivated.
 - Output is **theme-agnostic** and headless-friendly - easy to query, transform, and render elsewhere.
 - A lightweight UI that **complements** `theme.json` rather than fighting it.
 
