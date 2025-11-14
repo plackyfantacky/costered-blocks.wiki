@@ -6,19 +6,24 @@ This page outlines where **Costered Blocks** is heading. **No hard dates** and p
 
 ---
 
-## Recently Shipped (v1.3.0)
+## Recently Shipped (v1.3.1)
 - Core tabs: **Display**, **Dimensions**, **Spacing**, **Flexbox**, **Flex Item**, **Grid**, **Positioning**
 - Responsive/breakpoint aware styles
 - Migrated from inline style attributes to scoped css in a separate file.
 
 ---
 
-## v1.4.0 (future update - no ETA)
-- [ ] **Transform panel:** add support for Translate, Scale, and Rotate to start with. Also adding a controls to chain multiple properties together.
-- [ ] **core/image block width/height attribute:** known issue, but potentially a can of worms.
+## v1.4.0 (next update - Early December)
+- [ ] **Inline SVG block:** add support for uploading, sanitising, and ouputing SVG as inline-code on a page or post.
 
-## v1.5.0 (future update - no ETA)
+## Feature backlog (no goal dates)
+- [ ] **Transform panel:** add support for Translate, Scale, and Rotate to start with. Also adding a controls to chain multiple properties together.
+- [ ] **Motion panel:** define animation sequences and apply them to any block. Allow support for multiple sequences per block.
+- [ ] **Colour panel:** centralised colour tools for border, background, and text. Supports custom values and `theme.json` values.
+- [ ] **Type panel:** tweak CSS properties for typography without limiting the users choices. Supports custom values and `theme.json` values.
 - [ ] **WordPress Plugin Directory Submission**
+
+---
 
 # Anti-Goals (to keep scope sane)
 - ❌ Becoming just another page builder
